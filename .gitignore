@@ -1,0 +1,6 @@
+build/
+*.apk
+*.keystore
+assets/seed.bin
+*.xlsx
+__pycache__/
